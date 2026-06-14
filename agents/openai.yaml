@@ -1,0 +1,12 @@
+interface:
+  display_name: "Bridge Skill"
+  short_description: "Bridge ScanSci, Zotero, and OneFind"
+  default_prompt: "Use $bridge-skill to download a paper, import it into Zotero, refresh OneFind, and verify retrieval."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "scansci-pdf"
+      description: "Downloads permitted paper PDFs by DOI or arXiv ID."
+    - type: "mcp"
+      value: "onefind"
+      description: "Refreshes and searches the local OneFind Zotero knowledge source."
